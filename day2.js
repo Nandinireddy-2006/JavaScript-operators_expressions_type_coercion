@@ -8,10 +8,10 @@ console.log("5" === 5); //output: false
 console.log(null == 0); //output: false
 console.log(undefined == null); //output: true
 //Explanation:
-// ""9" > "100"" – Both are strings, so JavaScript compares them lexicographically. ""9"" comes after ""1"", so the result is true.
+// "9" > "100" – Both are strings, so JavaScript compares them lexicographically. "9" comes after "1", so the result is true.
 // "9 > "100"" – JavaScript converts the string into a number. 9 is not greater than 100, so false.
-// ""5" == 5" – Loose equality converts the string into a number, so true.
-// ""5" === 5" – Strict equality checks both value and data type, so false.
+// "5" == 5" – Loose equality converts the string into a number, so true.
+// "5" === 5" – Strict equality checks both value and data type, so false.
 // "null == 0" – Null is not loosely equal to zero, so false.
 // "undefined == null" – They are loosely equal to each other, so true.
 
@@ -32,18 +32,10 @@ console.log(0 && "hello"); //output: 0
 console.log("world" || 0); //output: world
 console.log(null || undefined && "JS"); //output: undefined
 console.log(" " && 55 && [] && "done"); //output: done
-//Explanation:
-// "0 && "hello"" – AND stops at the first falsy value, so output is 0.
-// ""world" || 0" – OR returns the first truthy value, so output is world.
-// ""null || undefined && "JS"" – AND has higher precedence than OR. The result is undefined.
-//"" " && 55 && [] && "done"" – All values before "done" are truthy, so the final output is done.
 
 //Question 2: What will be printed?
 console.log(true && false);
 //Correct Answer: B) false
-//Explanation:
-//The AND ("&&") operator returns true only when both conditions are true. Since one value is false, the output is false.
-
 
 //SECTION 3: ASSIGNMENT, BITWISE OPERATORS & EXPRESSIONS
 //Question 1: Rewrite using shorthand operators
@@ -67,8 +59,6 @@ console.log(p, q, r); //output: 5 13 0
 let a1 = 4, b1 = "6", c1 = 2;
 console.log(a1 + b1 * c1);
 //Correct Answer: A) 16
-//Explanation:
-//Multiplication has higher precedence than addition.
 
 //Question 4: What will be printed?
 let a2 = 4, b2 = "6", c2 = 2;
